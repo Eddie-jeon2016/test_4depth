@@ -11,7 +11,6 @@ const aboutTabs = [
   { label: '인재채용', href: '/about/careers' },
 ];
 
-/* ── 기업 가치 데이터 ── */
 const values = [
   {
     num: '01',
@@ -47,44 +46,29 @@ const values = [
   },
 ];
 
+const aboutDescription = (
+  <>
+    ㈜포뎁스는 공공·금융 분야에서 시스템 통합·구축·컨설팅·운영(Java 어플리케이션·웹 기반 기술·표준화 컨설팅) 등
+    다양한 기술 분야에서 탁월한 기술력과 꾸준한 사업성과를 입증하고 있습니다.<br />
+    기술융합과 혁신을 통해 고객의 비즈니스 가치를 극대화 하여 지속가능한 성장을 함께 만들어 가겠습니다.
+  </>
+);
+
 export default function AboutPage() {
   return (
     <>
-      {/* ── 공통 서브헤더 ── */}
-      <PageSubHeader title="COMPANY" tabs={aboutTabs} />
-
-      {/* ── A. ABOUT US 히어로 ── */}
-      <section className="w-full bg-white">
-        <div
-          className="mx-auto flex flex-col items-center text-center"
-          style={{ maxWidth: 1600, padding: '100px 160px 80px' }}
-        >
-          <p className="font-bold text-[#10a7e6]" style={{ fontSize: 22, marginBottom: 16 }}>
-            ABOUT US
-          </p>
-          <p style={{ fontSize: 30, fontWeight: 300, color: '#090e34', letterSpacing: '-0.02em' }}>
-            신뢰로 연결하고, 기술로 완성하는
-          </p>
-          <p
-            className="font-black text-[#090e34]"
-            style={{ fontSize: 90, letterSpacing: '-0.02em', lineHeight: 1.1, marginBottom: 40 }}
-          >
-            (주)포뎁스
-          </p>
-          <p
-            className="text-[#555]"
-            style={{ fontSize: 20, lineHeight: '180%', maxWidth: 900 }}
-          >
-            ㈜포뎁스는 공공·금융 분야에서 시스템 통합·구축·컨설팅·운영(Java 어플리케이션·웹 기반 기술·표준화 컨설팅) 등
-            다양한 기술 분야에서 탁월한 기술력과 꾸준한 사업성과를 입증하고 있습니다.<br />
-            기술융합과 혁신을 통해 고객의 비즈니스 가치를 극대화 하여 지속가능한 성장을 함께 만들어 가겠습니다.
-          </p>
-        </div>
-      </section>
+      <PageSubHeader
+        sectionTitle="COMPANY"
+        tabs={aboutTabs}
+        badge="ABOUT US"
+        subtitle="신뢰로 연결하고, 기술로 완성하는"
+        pageTitle="(주)포뎁스"
+        description={aboutDescription}
+      />
 
       {/* ── B. 기업 가치 (4원 + 센터 로고) ── */}
       <section className="w-full overflow-hidden bg-white">
-        <div className="mx-auto" style={{ maxWidth: 1600, padding: '0 160px 80px' }}>
+        <div className="mx-auto" style={{ maxWidth: 1600, padding: '80px 160px' }}>
 
           {/* 원형 레이아웃 */}
           <div className="relative mx-auto" style={{ width: 1280, height: 560 }}>
@@ -152,13 +136,11 @@ export default function AboutPage() {
             className="overflow-hidden rounded-[12px] border border-[#eee]"
             style={{ fontSize: 18 }}
           >
-            {/* 행 1 */}
             <div className="grid grid-cols-3">
               <InfoCell label="법인명" value="(주)포뎁스" />
               <InfoCell label="대표이사" value="강재식" bordered />
               <InfoCell label="홈페이지" value="https://www.4depth.com/" bordered />
             </div>
-            {/* 행 2 */}
             <div className="grid grid-cols-3 border-t border-[#eee]">
               <InfoCell label="연락처" value="Tel. (02)562-0027 / Fax. (02)501-5729" />
               <InfoCell label="설립일자" value="2001년 9월 1일 ~ 현재 (동종업종 25년)" bordered />
@@ -174,7 +156,6 @@ export default function AboutPage() {
           className="mx-auto flex items-center"
           style={{ maxWidth: 1600, padding: '80px 160px', gap: 60 }}
         >
-          {/* 좌측 설명 */}
           <div className="shrink-0" style={{ width: 330 }}>
             <h2 className="font-black text-[#090e34]" style={{ fontSize: 50, letterSpacing: '-0.02em', lineHeight: 1.1, marginBottom: 24 }}>
               TECHNOLOGY
@@ -187,7 +168,6 @@ export default function AboutPage() {
             </p>
           </div>
 
-          {/* 우측 캐러셀 */}
           <TechCarousel />
         </div>
       </section>
@@ -198,7 +178,6 @@ export default function AboutPage() {
           className="mx-auto flex items-start"
           style={{ maxWidth: 1600, padding: '80px 160px 100px', gap: 80 }}
         >
-          {/* 좌측 연락처 */}
           <div className="shrink-0" style={{ width: 400 }}>
             <h2
               className="font-black text-[#090e34]"
@@ -213,12 +192,10 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* 우측 지도 */}
           <div
             className="flex-1 overflow-hidden rounded-[12px] bg-[#e5e7eb]"
             style={{ minHeight: 400 }}
           >
-            {/* /img/map.png 파일을 추가하면 아래 div를 Image 컴포넌트로 교체 */}
             <div className="flex h-full min-h-[400px] items-center justify-center text-[#aaa]" style={{ fontSize: 18 }}>
               지도 이미지 준비 중 (public/img/map.png)
             </div>

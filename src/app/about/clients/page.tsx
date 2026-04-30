@@ -26,13 +26,16 @@ const clients = [
 export default function ClientsPage() {
   return (
     <>
-      <PageSubHeader title="COMPANY" tabs={aboutTabs} />
+      <PageSubHeader
+        sectionTitle="COMPANY"
+        tabs={aboutTabs}
+        badge="CUSTOMER"
+        pageTitle="주요고객"
+        description="공공·금융·기업 분야의 다양한 파트너와 함께 성장하고 있습니다."
+      />
 
       <section className="w-full bg-white">
         <div className="mx-auto" style={{ maxWidth: 1600, padding: '100px 160px' }}>
-          <h2 className="font-black text-[#090e34]" style={{ fontSize: 40, letterSpacing: '-0.02em', marginBottom: 60 }}>
-            주요고객
-          </h2>
           <div className="grid grid-cols-5 gap-[1px] overflow-hidden rounded-[12px] border border-[#eee]">
             {clients.map((c) => (
               <div

@@ -20,13 +20,16 @@ const careers = [
 export default function CareersPage() {
   return (
     <>
-      <PageSubHeader title="COMPANY" tabs={aboutTabs} />
+      <PageSubHeader
+        sectionTitle="COMPANY"
+        tabs={aboutTabs}
+        badge="HR"
+        pageTitle="인재채용"
+        description="깊이를 생각하는 IT전문기업 포뎁스와 함께 성장할 인재를 찾습니다."
+      />
 
       <section className="w-full bg-white">
         <div className="mx-auto" style={{ maxWidth: 1600, padding: '100px 160px' }}>
-          <h2 className="font-black text-[#090e34]" style={{ fontSize: 40, letterSpacing: '-0.02em', marginBottom: 60 }}>
-            인재채용
-          </h2>
           <div className="grid gap-4 md:grid-cols-2">
             {careers.map((job) => (
               <Card key={job.id} className="hover:shadow-md transition-shadow">

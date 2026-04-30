@@ -19,13 +19,15 @@ const history = [
 export default function HistoryPage() {
   return (
     <>
-      <PageSubHeader title="COMPANY" tabs={aboutTabs} />
+      <PageSubHeader
+        sectionTitle="COMPANY"
+        tabs={aboutTabs}
+        badge="HISTORY"
+        pageTitle="포뎁스가 걸어온 길"
+      />
 
       <section className="w-full bg-white">
         <div className="mx-auto" style={{ maxWidth: 1600, padding: '100px 160px' }}>
-          <h2 className="font-black text-[#090e34]" style={{ fontSize: 40, letterSpacing: '-0.02em', marginBottom: 60 }}>
-            주요연혁
-          </h2>
           <ol className="space-y-10">
             {history.map((item) => (
               <li key={item.year} className="flex gap-[60px]">
